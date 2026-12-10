@@ -1,0 +1,11 @@
+name: "Due Date Reminders for Google Sheets"
+description: "Due Date Reminders watches a date column in Google Sheets and emails the right people 30, 7 and 1 days before, on the day, and after it until the row is marked done. It runs hourly on Google's timer, so the file can be closed. Each row goes to its own address, or one combined message per person. Free trial, then $4.99/mo or $39/yr."
+source_url: "https://addons.greatwork.company/sheets-date-reminders?ref=everworks"
+category: "Invoicing Apps"
+tags:
+  - "paid"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nDue Date Reminders watches a date column in Google Sheets and emails the right people 30, 7 and 1 days before, on the day, and after it until the row is marked done. It runs hourly on Google's timer, so the file can be closed. Each row goes to its own address, or one combined message per person. Free trial, then $4.99/mo or $39/yr.\n\n## Features\n\n- Reminders 30, 7 and 1 days before, on the day, and after, or any mix you choose\n- Keeps following up every few days until the row is marked done\n- Runs hourly on Google's own timer with the file closed and your computer off\n- Each notice goes out once; sorting, inserting or deleting rows never repeats it\n\n## Pricing\n\nPaid. Starts at $4.99/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-date-reminders?ref=everworks>\n"
+updated_at: "2026-12-10 00:45"
