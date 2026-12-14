@@ -1,0 +1,10 @@
+name: "Quotestub for Wix"
+description: "Quote request app for Wix stores. Adds a Request a quote button to product pages and the side cart, lets the store price each request, sends large quotes to an approver, emails the customer a PDF quote and takes payment at the Wix checkout at the quoted prices."
+source_url: "https://greatwork.company/apps/quotestub-for-wix"
+category: "Estimates & Quotes"
+tags:
+  - "paid"
+  - "estimates"
+icon_url: "https://icons.duckduckgo.com/ip3/greatwork.company.ico"
+markdown: "## Pricing\n\nPaid, with a 14-day trial through Wix. Standard is $29 a month ($24 a month billed yearly) for 100 quotes a month and up to 2 approvers. Pro is $59 a month ($49 a month billed yearly) with no quote limit and up to 10 approvers.\n\n## Links\n\n- Website: <https://greatwork.company/apps/quotestub-for-wix>\n- Wix App Market: <https://www.wix.com/app-market/great-work-llc-quotestub-request-a-quote>\n"
+updated_at: "2026-12-14 10:10"
