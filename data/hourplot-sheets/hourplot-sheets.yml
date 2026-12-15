@@ -1,0 +1,13 @@
+name: "Hourplot for Google Sheets"
+description: "Hourplot reads the calendars you pick and writes an hours report into your spreadsheet: every event with its duration in a detail tab, and a summary tab with hours, billable hours and amounts per client, by week or month. Built for freelancers, consultants and agencies who bill time from their calendar."
+source_url: "https://addons.greatwork.company/sheets-calendar-hours?ref=everworks"
+category: "Invoicing Apps"
+tags:
+  - "paid"
+  - "saas"
+  - "api"
+  - "freelancer"
+  - "time-tracking"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nHourplot reads the calendars you pick and writes an hours report into your spreadsheet: every event with its duration in a detail tab, and a summary tab with hours, billable hours and amounts per client, by week or month. Built for freelancers, consultants and agencies who bill time from their calendar.\n\n## Features\n\n- Hours from any calendars you pick, any period\n- Hours by client from event title, color, guest email domain or calendar\n- Hourly rates per client, a default rate, non-billable clients, 18 currencies\n- Billing rounding (6, 10, 15, 30 or 60 minutes) and a minimum per event\n\n## Pricing\n\nPaid. Starts at $5.99/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-calendar-hours?ref=everworks>\n"
+updated_at: "2026-12-15 05:13"
