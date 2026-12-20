@@ -1,0 +1,11 @@
+name: "Email Clipper for Notion"
+description: "Save any Gmail email to a Notion database in one click: title, sender, date, Gmail link, labels, formatted body and attachments. Warns on duplicates. Free trial, then $15.99/mo or $129/yr."
+source_url: "https://addons.greatwork.company/gmail-to-notion?ref=everworks"
+category: "Invoicing Apps"
+tags:
+  - "paid"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nSave any Gmail email to a Notion database in one click: title, sender, date, Gmail link, labels, formatted body and attachments. Warns on duplicates. Free trial, then $15.99/mo or $129/yr.\n\n## Features\n\n- One-click save of the open Gmail email to any Notion database\n- Field mapping to your own properties, with sensible matches filled in\n- Title from the subject with Re: and Fwd: removed, or type your own\n- Formatted body with headings, links, lists, quotes and images; quoted replies left out\n\n## Pricing\n\nPaid. Starts at $15.99/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/gmail-to-notion?ref=everworks>\n"
+updated_at: "2026-12-20 18:12"
