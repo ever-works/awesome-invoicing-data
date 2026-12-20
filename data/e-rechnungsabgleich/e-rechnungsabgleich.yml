@@ -1,0 +1,12 @@
+name: "E-Rechnungsabgleich"
+description: "Checks outgoing German e-invoices before they are sent: compares the net, tax, gross and payable EUR amounts in XRechnung XML (UBL or CII), or in the XML embedded in ZUGFeRD and Factur-X PDFs, with a CSV export from the ERP, and flags differences, missing prepayments and duplicate invoice numbers. Runs locally in the browser or as an offline HTML file, in German. Free for up to 10 invoices per run; a company edition is offered on request."
+source_url: "https://udav-xml-abgleich-261218-580zdu.openpouch.sh/"
+category: "E-Invoicing Compliance"
+tags:
+  - "erp"
+  - "ubl"
+  - "tax-compliance"
+  - "freemium"
+icon_url: "https://udav-xml-abgleich-261218-580zdu.openpouch.sh/mark.svg"
+markdown: "## Pricing\n\nFree trial in the browser or as an offline package, for up to 10 invoices per run. A company edition for up to 1,000 invoices per run is offered on request, at an indicative one-time price of €490 plus VAT; the site takes inquiries only.\n\n## Notes\n\nIt compares amounts and checks selected sums in the XML, such as BR-CO-16. It does not issue invoices and does not replace a full XRechnung validation. The site and the app are in German.\n\n## Links\n\n- Website: <https://udav-xml-abgleich-261218-580zdu.openpouch.sh/>\n- Browser trial: <https://udav-xml-abgleich-261218-580zdu.openpouch.sh/testen.html>\n"
+updated_at: "2026-12-20 16:56"
