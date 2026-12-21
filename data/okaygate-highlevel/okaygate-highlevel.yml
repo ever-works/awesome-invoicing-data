@@ -1,0 +1,11 @@
+name: "Okaygate for HighLevel"
+description: "Okaygate adds a real approval step to HighLevel workflows. Pick approvers by team member, role, email, mobile number or contact field. Require any one, everyone or N of M, and chain up to three steps. Requests go out through your own CRM email and SMS with Approve and Reject buttons; nothing is recorded until the approver presses Confirm. Reminders, deadlines, a decisions page and a note on every contact. 14-day trial, then $29 per month."
+source_url: "https://hl.greatwork.company/approvals/docs?ref=everworks"
+category: "Invoicing Apps"
+tags:
+  - "paid"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/hl.greatwork.company.ico"
+markdown: "## Overview\n\nOkaygate adds a real approval step to HighLevel workflows. Pick approvers by team member, role, email, mobile number or contact field. Require any one, everyone or N of M, and chain up to three steps. Requests go out through your own CRM email and SMS with Approve and Reject buttons; nothing is recorded until the approver presses Confirm. Reminders, deadlines, a decisions page and a note on every contact. 14-day trial, then $29 per month.\n\n## Features\n\n- Request approval workflow action with Approved, Rejected, Expired and Not completed paths\n- Start approval action plus an Approval decided trigger for workflows that keep going\n- Approvers by team member, role, email, mobile number or contact field, or the contact themselves\n- Any one, everyone, or N of M approvals, with up to three chained steps\n\n## Pricing\n\nPaid. Starts at $29/mo.\n\n## Links\n\n- Website: <https://hl.greatwork.company/approvals/docs?ref=everworks>\n"
+updated_at: "2026-12-21 14:16"
