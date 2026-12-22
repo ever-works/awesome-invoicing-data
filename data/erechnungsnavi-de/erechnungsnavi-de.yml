@@ -1,0 +1,11 @@
+name: "erechnungsnavi.de"
+description: "Free online validator for German e-invoices. Checks XRechnung (UBL and CII) and the XML embedded in ZUGFeRD PDFs against the KoSIT rules for XRechnung 3.0.2, in the browser, without upload or sign-up. In German."
+source_url: "https://erechnungsnavi.de/validator"
+category: "E-Invoicing Compliance"
+tags:
+  - "free"
+  - "ubl"
+  - "tax-compliance"
+icon_url: "https://icons.duckduckgo.com/ip3/erechnungsnavi.de.ico"
+markdown: "## Overview\n\nThe validator checks the XML schema and the EN 16931 and XRechnung business rules, explains each finding in plain German with its location in the file, and can save an HTML report. The site also has an XRechnung viewer and a reference of 305 XRechnung rules.\n\n## Pricing\n\nFree, without sign-up.\n\n## Notes\n\nIt does not cover the special scenarios of the KoSIT configuration, such as extensions and CVD, or the PDF/A check for ZUGFeRD. The site says a result without errors is no confirmation of conformity and that the official KoSIT validator is the binding check. It is an independent site, not an official KoSIT or EU service.\n\n## Links\n\n- Validator: <https://erechnungsnavi.de/validator>\n- Viewer: <https://erechnungsnavi.de/xrechnung-viewer>\n- Rule reference: <https://erechnungsnavi.de/pruefregel-atlas>\n"
+updated_at: "2026-12-22 11:49"
