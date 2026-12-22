@@ -1,0 +1,11 @@
+name: "PickMerge for Google Sheets"
+description: "Make a Google Doc or PDF for every Google Sheets row or Form response from your own template, and email it if you like. Opens only the files you pick, not your whole Drive. Free trial, then $99/year."
+source_url: "https://addons.greatwork.company/sheets-doc-merge?ref=everworks"
+category: "Invoicing Apps"
+tags:
+  - "paid"
+  - "saas"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/addons.greatwork.company.ico"
+markdown: "## Overview\n\nMake a Google Doc or PDF for every Google Sheets row or Form response from your own template, and email it if you like. Opens only the files you pick, not your whole Drive. Free trial, then $99/year.\n\n## Features\n\n- One Google Doc or PDF (or both) per sheet row or Form response\n- Opens only the files you pick (drive.file), never your whole Drive\n- Keeps template formatting: tables, headers, footers, images, document tabs\n- Preview checks placeholders, missing emails and empty headers before anything is created\n\n## Pricing\n\nPaid. Starts at $8.99/month.\n\n## Links\n\n- Website: <https://addons.greatwork.company/sheets-doc-merge?ref=everworks>\n"
+updated_at: "2026-12-22 14:27"
