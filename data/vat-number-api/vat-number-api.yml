@@ -1,0 +1,13 @@
+name: "VAT Number API"
+description: "API and MCP server that validates EU VAT numbers against the live VIES registry before invoicing, with checksum checks for GB, CH, NO and AU."
+source_url: "https://vatnumberapi.com/"
+category: "Invoice APIs"
+tags:
+  - "api"
+  - "vat"
+  - "tax-compliance"
+  - "free-plan"
+  - "developer-first"
+icon_url: "https://icons.duckduckgo.com/ip3/vatnumberapi.com.ico"
+markdown: "## Overview\n\nREST API and hosted MCP server for checking a customer's VAT number before issuing a reverse-charge or intra-EU invoice. It validates format and checksum (FR, GB, XI, NO, CH, AU) and queries the live EU VIES registry, returning the registered company name and address when the member state provides them.\n\n## Features\n\n- Live VIES lookup for the 27 EU member states and Northern Ireland (XI)\n- Checksum checks for GB, CH, NO and AU numbers, which VIES does not cover\n- VIES outages reported separately from invalid numbers, so a temporary failure is not stored as \"invalid\"\n- MCP server (Streamable HTTP) with a read-only `check_vat` tool for AI assistants\n\n## Pricing\n\nFree tier of 20 checks per day. Pro plan at 9 EUR per month for higher volume.\n\n## Links\n\n- Website: <https://vatnumberapi.com/>\n- MCP endpoint: <https://vatnumberapi.com/mcp>\n- Client repository: <https://github.com/ricco020/vat-number-mcp>\n"
+updated_at: "2026-12-27 22:05"
