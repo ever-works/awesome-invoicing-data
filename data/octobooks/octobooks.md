@@ -5,7 +5,7 @@ Accounting software with invoicing for companies and sole traders in the UK, Ger
 ## Features
 
 - Invoices in GBP or EUR, matched to bank payments
-- Payment reminders on a set schedule, with sending off until the user switches it on
+- Reminders for unpaid invoices
 - Receipts scanned with the phone app and matched to bank lines
 - Hosted MCP connector for Claude, plus a REST API with webhooks on every plan
 
