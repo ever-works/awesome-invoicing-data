@@ -1,0 +1,10 @@
+name: "Otter Ledger"
+description: "Browser app that matches USDC and USDT payments on six blockchains to freelance invoices and keeps the ledger on your own device."
+source_url: "https://otter-books-app.apps.grok.bot"
+category: "Freelancer Billing"
+tags:
+  - "freemium"
+  - "freelancer"
+icon_url: "https://icons.duckduckgo.com/ip3/otter-books-app.apps.grok.bot.ico"
+markdown: "## Overview\n\nOtter Ledger is a web app for freelancers and contractors who are paid in USDC or USDT. You create invoices, add a read-only wallet address, and match incoming transfers to the invoices, including partial payments and refunds. It covers Base, Ethereum, Arbitrum, Optimism, Polygon and Solana.\n\nThe ledger is stored in your browser, not on the maker's servers. Reading the chains and exchange rates uses third-party services. It exports PDF invoices, CSV files for QuickBooks Online and Xero, and Excel.\n\n- Runs on: web, installable as an app\n\n## Pricing\n\nA demo ledger and 3 real invoices are free. Pro is a one-time payment of 5.99 USDC on Base, for unlimited invoices and the annual tax ZIP. The payment comes from your own wallet and can't be reversed.\n\n## Links\n\n- Website: <https://otter-books-app.apps.grok.bot>\n"
+updated_at: "2027-01-02 09:30"
